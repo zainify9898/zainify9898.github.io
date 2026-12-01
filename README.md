@@ -18,5 +18,5 @@ Void-canvas system: true black (`#000000`) with near-black `#111111` panels and 
 
 ## Links
 
-- LinkedIn: https://www.linkedin.com/in/muhammad-zain-ul-islam-5b1a2138b
+- LinkedIn: https://www.linkedin.com/in/muhammadzainulislam
 - GitHub: https://github.com/zainify9898
